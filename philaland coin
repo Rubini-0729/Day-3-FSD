@@ -1,0 +1,10 @@
+T = int(input())
+l=[]
+for _ in range(T):
+    N = int(input())
+    count = 0
+    while N > 0:
+        N = N // 2
+        count += 1
+    l.append(count)
+print(*l,sep="\n")
